@@ -4,5 +4,15 @@ RewriteEngine On
 RewriteCond %{HTTP_HOST} ^www\.meetkhunt\.com$ [NC]
 RewriteRule ^(.*)$ https://meetkhunt.com/$1 [R=301,L]
 
+# Case studies (/projects/<slug>/) must never be indexed. The pages already
+# carry <meta name="robots" content="noindex">; this sends the same rule as an
+# HTTP header too. /projects/ and its filter tabs stay indexable — keep this
+# list in step with WORK_FILTERS in lib/data.ts.
+RewriteCond %{REQUEST_URI} ^/projects/[^/]+/?(index\.html)?$
+RewriteCond %{REQUEST_URI} !^/projects/(shopify|wordpress|landing-pages|checkout-champ|wix|squarespace)/
+RewriteRule ^ - [E=CASE_STUDY:1]
+Header set X-Robots-Tag "noindex, follow" env=CASE_STUDY
+Header set X-Robots-Tag "noindex, follow" env=REDIRECT_CASE_STUDY
+
 # Serve the site's own 404 page (built from app/not-found.tsx) for unknown URLs
 ErrorDocument 404 /404.html
