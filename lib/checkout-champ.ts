@@ -342,7 +342,10 @@ export const CC_GUIDES = {
   description:
     "Practical write-ups on building, customizing and troubleshooting Checkout Champ funnels.",
   allLabel: "All Checkout Champ articles",
-  slugs: ["checkout-champ-subscription-frontend-setup"] as string[],
+  slugs: [
+    "checkout-champ-subscription-frontend-setup",
+    "checkout-champ-funnel-qa-checklist",
+  ] as string[],
 };
 
 export const CC_WHY = {
