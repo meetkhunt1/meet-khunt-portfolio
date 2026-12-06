@@ -6,3 +6,10 @@ RewriteRule ^(.*)$ https://meetkhunt.com/$1 [R=301,L]
 
 # Serve the site's own 404 page (built from app/not-found.tsx) for unknown URLs
 ErrorDocument 404 /404.html
+
+# Private store audits (/audit/<brand>/): keep them out of search results
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} =~ m#^/audit/#">
+    Header set X-Robots-Tag "noindex, nofollow"
+  </If>
+</IfModule>
