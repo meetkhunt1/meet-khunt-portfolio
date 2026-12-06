@@ -25,6 +25,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
   if (!is_string($key) || !hash_equals(READ_KEY_SHA256, hash('sha256', $key))) {
     http_response_code(404); echo '{}'; exit;
   }
+  /* One-time setup, key-protected: where to push instant alerts (kept out of the repo). */
+  if (isset($_GET['set_ntfy'])) {
+    $topic = preg_replace('/[^A-Za-z0-9_-]/', '', (string)$_GET['set_ntfy']);
+    file_put_contents($dir . '/config.json', json_encode(['ntfy' => $topic]));
+    echo json_encode(['ok' => true]); exit;
+  }
   $since = max(0, (int)($_GET['since'] ?? 0));
   $lines = is_file($log) ? file($log, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) : [];
   echo json_encode(['total' => count($lines), 'events' => array_map('json_decode', array_slice($lines, $since))]);
@@ -69,6 +75,17 @@ if (in_array($event, ALERT_EVENTS, true)) {
   $subject = "[Audit] $brand $what";
   $body = "$brand $what.\n\nPage: https://meetkhunt.com/audit/$slug/\nTime (UTC): {$row['ts']}\nDevice: {$row['ua']}\nSession: {$row['sid']}\n";
   @mail(ALERT_TO, $subject, $body, "From: Meet Khunt site <tracker@meetkhunt.com>\r\nContent-Type: text/plain; charset=utf-8");
+  /* Instant phone push via ntfy (topic stored outside the web root). */
+  $cfg = @json_decode(@file_get_contents($dir . '/config.json') ?: '{}', true);
+  if (!empty($cfg['ntfy'])) {
+    $ctx = stream_context_create(['http' => [
+      'method' => 'POST',
+      'timeout' => 4,
+      'header' => "Title: $brand $what\r\nTags: eyes\r\nClick: https://meetkhunt.com/audit/$slug/\r\nContent-Type: text/plain",
+      'content' => "Time (UTC): {$row['ts']}\nDevice: {$row['ua']}",
+    ]]);
+    @file_get_contents('https://ntfy.sh/' . $cfg['ntfy'], false, $ctx);
+  }
 }
 
 http_response_code(204);
