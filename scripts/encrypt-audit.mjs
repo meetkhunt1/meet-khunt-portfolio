@@ -30,7 +30,18 @@ if (!/^[a-z0-9-]+$/.test(slug)) {
 const ITERATIONS = 250000;
 const normalise = (p) => p.toLowerCase().replace(/[^a-z0-9]/g, "");
 
-const html = await marked.parse(fs.readFileSync(reportPath, "utf8"), { gfm: true });
+/* Tool icons: write {{shopify}}, {{google}}, {{meta}}... in the report. */
+const icons = JSON.parse(fs.readFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), "audit-icons.json"), "utf8"));
+const md = fs.readFileSync(reportPath, "utf8").replace(/\{\{(\w+)\}\}/g, (m, k) => icons[k] ?? m);
+let html = await marked.parse(md, { gfm: true });
+/* Screenshots sit next to the report; inline them so they are encrypted too. */
+const mime = { jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png", webp: "image/webp", gif: "image/gif" };
+html = html.replace(/src="(?!https?:|data:)([^"]+)"/g, (m, rel) => {
+  const file = path.resolve(path.dirname(reportPath), rel);
+  const ext = path.extname(file).slice(1).toLowerCase();
+  if (!fs.existsSync(file) || !mime[ext]) throw new Error(`Image not found or unsupported: ${rel}`);
+  return `src="data:${mime[ext]};base64,${fs.readFileSync(file).toString("base64")}" loading="lazy"`;
+});
 const salt = crypto.getRandomValues(new Uint8Array(16));
 const iv = crypto.getRandomValues(new Uint8Array(12));
 const baseKey = await crypto.subtle.importKey(

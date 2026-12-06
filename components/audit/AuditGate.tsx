@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import Prose from "@/components/content/Prose";
+import "./audit.css";
 import type { EncryptedAudit } from "@/lib/audits";
 
 /** Same rule as scripts/encrypt-audit.mjs: lower case, letters and digits only. */
@@ -54,9 +55,8 @@ export default function AuditGate({ audit }: { audit: EncryptedAudit }) {
   if (html) {
     return (
       <article className="section-row pb-24 pt-[24px] lg:pt-[32px]">
-        <div className="mx-auto max-w-[780px]">
-          <p className="label text-muted">Private store audit · {audit.brand}</p>
-          <Prose html={html} className="mt-8" />
+        <div className="audit-report mx-auto max-w-[860px]">
+          <Prose html={html} />
         </div>
       </article>
     );
