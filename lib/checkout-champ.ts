@@ -345,6 +345,7 @@ export const CC_GUIDES = {
   slugs: [
     "checkout-champ-subscription-frontend-setup",
     "checkout-champ-funnel-qa-checklist",
+    "konnektive-crm-vs-checkout-champ",
   ] as string[],
 };
 
