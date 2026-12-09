@@ -243,7 +243,7 @@ export default async function CheckoutChampDeveloperPage() {
                   <div>
                     <dt className="category">Location</dt>
                     <dd className="mt-1.5 font-ui text-[14px] text-fg">
-                      Working worldwide
+                      Rajkot, India · working worldwide
                     </dd>
                   </div>
                   <div>

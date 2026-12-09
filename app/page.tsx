@@ -7,7 +7,12 @@ import Tools from "@/components/sections/Tools";
 import About from "@/components/sections/About";
 import HomeFaq from "@/components/sections/HomeFaq";
 import Contact from "@/components/sections/Contact";
+import type { Metadata } from "next";
 import { HOME_FAQ, SERVICES, SITE } from "@/lib/data";
+
+/* Title and description come from the layout; this only adds the canonical,
+   which the home page was missing. */
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 import { CC_PATH } from "@/lib/checkout-champ";
 import {
   PERSON_ID,
