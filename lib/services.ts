@@ -66,7 +66,7 @@ export const SHOPIFY_PAGE: ServicePage = {
     cta: "Let's talk",
   },
   intro:
-    "Meet Khunt is an ecommerce front-end developer who designs and builds Shopify stores for DTC brands and agencies. His Shopify work includes complete store redesigns for Baby Gains, Hanson of Sonoma and Aavilo, a collection page for Athletic Annex, and long-form landing pages for Riversol and Jadu Beauty. He builds custom theme sections in Liquid, HTML, CSS and JavaScript, turns Figma designs into working storefronts, and works directly with brands or white-label for agencies.",
+    "Meet Khunt is an ecommerce front-end developer based in Rajkot, India, who designs and builds Shopify stores for D2C (DTC) brands and agencies worldwide. His Shopify work includes complete store redesigns for Baby Gains, Hanson of Sonoma and Aavilo, a collection page for Athletic Annex, and long-form landing pages for Riversol and Jadu Beauty. He builds custom theme sections in Liquid, HTML, CSS and JavaScript, turns Figma designs into working storefronts, and works directly with brands or white-label for agencies.",
   services: {
     heading: "Shopify Development Services",
     description:

@@ -2,7 +2,7 @@ export const SITE = {
   /* Leads with what clients search for: the platforms and who it is for. */
   title: "Meet Khunt | Shopify & Checkout Champ Developer for DTC Brands",
   description:
-    "Meet Khunt builds Shopify stores, landing pages, advertorials and Checkout Champ and Funnelish funnels for DTC brands and agencies. Send a project inquiry.",
+    "Meet Khunt, a developer in Rajkot, India, builds Shopify stores, landing pages and Checkout Champ and Funnelish funnels for D2C brands and agencies worldwide.",
   /** Google Tag Manager container ID. Empty = off. */
   gtmId: "GTM-PG4RVBH5",
   /**
@@ -1855,6 +1855,10 @@ export const HOME_FAQ = {
       a: "That also depends on scope. You get a timeline together with the quote, so you know when to expect each page before anything starts.",
     },
     {
+      q: "Where are you based, and who do you work with?",
+      a: "I'm based in Rajkot, India, and work remotely with D2C (DTC) brands and agencies worldwide, on Shopify stores and redesigns, landing pages and Checkout Champ and Funnelish funnels.",
+    },
+    {
       q: "Which platforms do you build on?",
       a: "Shopify for stores, Checkout Champ and Funnelish for funnels, and WordPress for content sites. Designs usually start in Figma, and I can design them too.",
     },
@@ -1899,7 +1903,7 @@ export const ABOUT = {
   /* Trimmed to roughly five lines: the column has to finish level with the
      portrait beside it. */
   paragraph:
-    "I’m an ecommerce frontend specialist who designs, develops and optimizes high-performing storefronts for DTC brands worldwide - from complete Shopify redesigns to landing pages built for paid traffic. My focus is what actually moves the needle: faster load times, clearer hierarchy, stronger product presentation.",
+    "I’m an ecommerce frontend specialist based in Rajkot, India, who designs, develops and optimizes high-performing storefronts for D2C brands worldwide - from complete Shopify redesigns to landing pages built for paid traffic. My focus is what actually moves the needle: faster load times, clearer hierarchy, stronger product presentation.",
   ctaPrimary: "Let’s talk",
   ctaSecondary: "See the work",
   services: MAIN_SERVICES.map((s) => s.label),
@@ -2001,7 +2005,7 @@ export const FOOTER = {
   address: [
     "Ecommerce Frontend Specialist",
     "Shopify · WordPress · DTC",
-    "Working worldwide",
+    "Rajkot, India · working worldwide",
   ],
   teaser: ["Do you like", "What you see?"],
   contactHref: "#contact",

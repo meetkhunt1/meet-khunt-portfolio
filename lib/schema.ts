@@ -36,6 +36,14 @@ export function personSchema(knowsAbout: string[] = []) {
     /* The About section lives on the home page; there is no separate page. */
     url: absoluteUrl("/#about"),
     image: absoluteUrl(ABOUT.portrait),
+    /* Where Meet is based. Stated on the site too (About, service pages). */
+    address: {
+      "@type": "PostalAddress",
+      addressLocality: "Rajkot",
+      addressRegion: "Gujarat",
+      addressCountry: "IN",
+    },
+    areaServed: "Worldwide",
     sameAs: SAME_AS,
     ...(knowsAbout.length ? { knowsAbout } : {}),
   };

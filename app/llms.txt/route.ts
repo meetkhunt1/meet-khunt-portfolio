@@ -35,7 +35,7 @@ export async function GET() {
     "",
     `> ${SITE.description}`,
     "",
-    "Meet Khunt is an ecommerce front-end developer working worldwide with DTC brands and agencies. " +
+    "Meet Khunt is an ecommerce front-end developer based in Rajkot, India, working worldwide with D2C (DTC) brands and agencies. " +
       "He builds Shopify stores and pages, landing pages and advertorials for paid traffic, and complete sales funnels in Checkout Champ and Funnelish. " +
       `${HERO.proof}.`,
     "",

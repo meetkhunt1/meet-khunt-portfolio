@@ -40,7 +40,7 @@ export const WHITE_LABEL_PAGE: ServicePage = {
     cta: "Let's talk",
   },
   intro:
-    "White label Shopify development means an agency hands Shopify build work to an outside developer, who delivers it under the agency's name. Meet Khunt is a Shopify developer who works this way for agencies: he builds custom theme sections in Liquid, HTML, CSS and JavaScript, complete store redesigns, Figma to Shopify builds, product and collection pages, and landing pages for paid traffic. His Shopify work includes store redesigns for Baby Gains, Hanson of Sonoma and Aavilo, a collection page for Athletic Annex, and landing pages for Riversol and Jadu Beauty.",
+    "White label Shopify development means an agency hands Shopify build work to an outside developer, who delivers it under the agency's name. Meet Khunt is a Shopify developer based in Rajkot, India, who works this way for agencies: he builds custom theme sections in Liquid, HTML, CSS and JavaScript, complete store redesigns, Figma to Shopify builds, product and collection pages, and landing pages for paid traffic. His Shopify work includes store redesigns for Baby Gains, Hanson of Sonoma and Aavilo, a collection page for Athletic Annex, and landing pages for Riversol and Jadu Beauty.",
   services: {
     heading: "Shopify Work You Can Hand Off",
     description:
@@ -232,7 +232,7 @@ export const STORE_REDESIGN_PAGE: ServicePage = {
     eyebrow: "Shopify Store Redesign",
     headline: "Shopify Store Redesign Services for DTC Brands",
     description:
-      "I'm Meet Khunt. I redesign Shopify stores for DTC brands: the homepage, product pages, collection pages and the path to checkout, rebuilt so the store matches the brand and makes buying easy, especially on a phone.",
+      "I'm Meet Khunt, a Shopify developer in Rajkot, India. I redesign Shopify stores for D2C brands: the homepage, product pages, collection pages and the path to checkout, rebuilt so the store matches the brand and makes buying easy, especially on a phone.",
     ctaSecondary: { label: "See redesign work", href: "/projects/shopify/" },
   },
   fold: {
@@ -247,7 +247,7 @@ export const STORE_REDESIGN_PAGE: ServicePage = {
     cta: "Let's talk",
   },
   intro:
-    "A Shopify store redesign rebuilds how a store looks and works, usually the homepage, product pages, collection pages, navigation and mobile experience, while keeping the products, customers, orders and SEO the store already has. Meet Khunt redesigns Shopify stores for DTC brands: his redesigns include Baby Gains, a children's fitness brand, Hanson of Sonoma, a premium spirits brand, Aavilo, a pet wellness brand, and Mumma Mall, an Indian kids' store. He builds every page as editable Shopify theme sections and works on an unpublished theme so the live store keeps selling until launch.",
+    "A Shopify store redesign rebuilds how a store looks and works, usually the homepage, product pages, collection pages, navigation and mobile experience, while keeping the products, customers, orders and SEO the store already has. Meet Khunt, a Shopify developer based in Rajkot, India, redesigns Shopify stores for D2C (DTC) brands: his redesigns include Baby Gains, a children's fitness brand, Hanson of Sonoma, a premium spirits brand, Aavilo, a pet wellness brand, and Mumma Mall, an Indian kids' store. He builds every page as editable Shopify theme sections and works on an unpublished theme so the live store keeps selling until launch.",
   services: {
     heading: "What a Shopify Redesign Covers",
     description: "The whole store, or the pages that matter most for your sales.",
