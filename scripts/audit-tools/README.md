@@ -18,6 +18,8 @@ A founder should read the audit and think "yes, that's a real problem, I'd pay t
    sold out, `{{ }}`, undefined), timers, shipping/returns/guarantee lines, broken images, broken internal links,
    failed requests, console errors, small tap targets, sideways scrolling. Use `--cart` on product pages: it taps
    add-to-cart (never checkout, never types anything) and screenshots `m_cart.png`.
+   It ALSO checks the **homepage** with the same checks (`home_5s.png` = first screen after 5 s, `home_full.png`) and compares
+   the offers on the two pages. Many ad visitors tap the logo or "Shop all" before buying, so the homepage matters too.
 3. `python3 scripts/audit-tools/sheet.py <slug>` → `/tmp/sheet_<slug>.jpg`. Look at the WHOLE mobile page top to bottom, plus
    `m_top.png`, `d_top.png` and `m_cart.png`. If they run Meta ads, open the ad (Leads MCP `meta_ads_lookup`) and compare what the
    ad promises with what the page shows first.
@@ -32,6 +34,9 @@ A founder should read the audit and think "yes, that's a real problem, I'd pay t
    - **Speed:** LCP over ~2.5 s or load over ~4 s on the test, very heavy pages (10 MB+).
    - **Copy:** confusing headline, typos in key places, claims that contradict each other.
    - **Mobile:** sideways scrolling, tiny or overlapping buttons, text cut off.
+   - **Homepage:** does a full-screen pop-up cover it? Is the deal on the homepage different from the ad page (e.g. 17% off on the
+     product, a "15% off first order" pop-up on the homepage)? Is the main product easy to find from the first screen? Broken links
+     or sold-out items pushed there? Homepage findings go through the same sales test; at most 1 of the 2–4 findings is homepage-only.
 
 ### B. Keep only what matters
 6. Score every note with the **sales test**. Keep it only if ALL four are true:
