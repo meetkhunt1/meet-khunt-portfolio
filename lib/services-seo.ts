@@ -447,3 +447,237 @@ export const STORE_REDESIGN_PAGE: ServicePage = {
     "Conversion rate optimization",
   ],
 };
+
+/* ------------------------------------------------------------------------ */
+/* eCommerce virtual assistant (technical)                                   */
+/* ------------------------------------------------------------------------ */
+
+export const ECOMMERCE_VA_PAGE: ServicePage = {
+  path: "/ecommerce-virtual-assistant/",
+  meta: {
+    title: "eCommerce Virtual Assistant for Shopify Stores | Meet Khunt",
+    description:
+      "A technical eCommerce virtual assistant for Shopify and D2C brands: store management, product and page updates, landing pages, funnels, tracking and QA.",
+  },
+  name: "eCommerce Virtual Assistant",
+  hero: {
+    eyebrow: "eCommerce Virtual Assistant",
+    headline: "eCommerce Virtual Assistant for Shopify Stores and D2C Brands",
+    description:
+      "I'm Meet Khunt, a Shopify developer in Rajkot, India who works as a technical eCommerce virtual assistant for D2C brands and agencies. I take the store's ongoing build and update work off your plate: products and collections, page and theme changes, landing pages, funnels, tracking and testing.",
+    ctaSecondary: { label: "See Shopify work", href: "/projects/shopify/" },
+  },
+  fold: {
+    lines: ["eCommerce virtual assistant.", "With developer skills."],
+    lead: [
+      { text: "A technical virtual assistant for your Shopify store", bold: true },
+      { text: ": product and page updates, theme edits, landing pages, funnels and tracking, " },
+      { text: "handled by a developer", bold: true },
+      { text: " so nothing breaks." },
+    ],
+    mark: "assistant",
+    cta: "Let's talk",
+  },
+  intro:
+    "An eCommerce virtual assistant is a remote helper who takes ongoing online store tasks off a brand's team. Meet Khunt, based in Rajkot, India, is a technical eCommerce virtual assistant for Shopify stores and D2C brands: rather than admin work, he handles the store's build and update work, including products and collections, page and theme changes in Shopify Liquid, landing pages and advertorials, Checkout Champ and Funnelish funnel updates, tracking pixels and UTMs, A/B test setup and full checkout QA with test orders. He is a Shopify developer, so changes are made safely on a development or unpublished theme, and he works directly with brands or white label for agencies.",
+  services: {
+    heading: "What an eCommerce VA Can Take Off Your Plate",
+    description:
+      "The recurring store work that needs more than admin skills but doesn't justify a full-time developer.",
+    items: [
+      {
+        title: "Shopify Store Management",
+        text: "Ongoing store updates: products, collections, navigation, banners, pages and sale setups, kept tidy and consistent.",
+      },
+      {
+        title: "Product & Collection Setup",
+        text: "New products, variants, images and descriptions added to the store, with collections and product pages that display them properly.",
+      },
+      {
+        title: "Theme Edits & Fixes",
+        text: "Layout changes, new sections and broken things fixed in Shopify Liquid, HTML, CSS and JavaScript, tested before they go live.",
+      },
+      {
+        title: "Landing Pages & Advertorials",
+        text: "Pages for your paid campaigns built from your copy and Figma, in Shopify, PageFly, Funnelish or Checkout Champ.",
+      },
+      {
+        title: "Funnel Updates",
+        text: "Checkout Champ and Funnelish funnel changes: new offers, upsells and downsells, page swaps and step-path updates.",
+      },
+      {
+        title: "Tracking, Testing & QA",
+        text: "Pixels, UTMs and events set up and checked, A/B tests configured, and the full journey tested with live test orders.",
+      },
+    ],
+  },
+  sections: [
+    {
+      heading: "A Technical eCommerce Virtual Assistant, Not an Admin VA",
+      paragraphs: [
+        "Most eCommerce virtual assistants handle admin: inboxes, customer emails and order processing. That help is valuable, but it stops at the point where a task touches the theme, a funnel or tracking code, and those are the tasks that tend to sit in a D2C brand's backlog for weeks.",
+        "That is the gap I fill. I'm a Shopify developer who works like a virtual assistant: you send tasks as they come up, and I handle the ones that need technical skills, from a product page change to a new advertorial or an upsell added to a Checkout Champ funnel. Because I build and test on a development or unpublished theme, the live store keeps selling while the work is done.",
+      ],
+    },
+    {
+      heading: "Tasks Brands Send a Shopify Virtual Assistant",
+      bullets: [
+        {
+          title: "Launch a new product",
+          text: "Add the product and variants, build or update its product page and put it in the right collections and menus.",
+        },
+        {
+          title: "Set up a sale or offer",
+          text: "Update banners, collection pages and landing pages for the promotion, then check the offer works through checkout.",
+        },
+        {
+          title: "Build a page for a new ad",
+          text: "Turn the copy and design for a new campaign into a landing page, advertorial or listicle, mobile first.",
+        },
+        {
+          title: "Change a funnel",
+          text: "Add an upsell or downsell, swap an offer or change a step in a Checkout Champ or Funnelish funnel.",
+        },
+        {
+          title: "Fix something that broke",
+          text: "An app conflict, a layout that broke on mobile or a section that stopped working, found and fixed in the theme code.",
+        },
+        {
+          title: "Check the tracking",
+          text: "Confirm pixels, events and UTMs fire on the right pages, so your ad platforms see the sales your funnel makes.",
+        },
+      ],
+    },
+    {
+      heading: "eCommerce Virtual Assistant vs Hiring a Developer",
+      paragraphs: [
+        "A full-time developer only pays off when there is always enough development work. Most D2C brands have a steady stream of smaller technical tasks instead: a few product updates, a page change, a new landing page, a funnel tweak. A technical eCommerce virtual assistant covers that stream without the cost of a full-time hire.",
+        "When a bigger project comes up, such as a store redesign or a new funnel built from scratch, the same person who knows your store can take it on, rather than briefing an agency from zero.",
+      ],
+    },
+    {
+      heading: "What I Don't Cover",
+      paragraphs: [
+        "To keep expectations clear: I don't handle customer service, inbox management, order processing or bookkeeping. If you need those, a general eCommerce VA is the better fit, and I'm happy to work alongside one on the technical side of the store.",
+      ],
+    },
+  ],
+  work: {
+    heading: "Shopify Work I've Built",
+    description:
+      "A selection of Shopify stores, pages and funnels from my portfolio: the kind of store work I take on.",
+    slugs: ["baby-gains", "hanson-of-sonoma", "aavilo", "athletic-annex", "riversol", "jadu-beauty"],
+    allHref: "/projects/shopify/",
+    allLabel: "All Shopify projects",
+  },
+  process: {
+    heading: "How Working Together Works",
+    steps: [
+      {
+        title: "Share the Tasks",
+        text: "Send the tasks you want handled and store access. I review them and ask questions before anything is quoted.",
+      },
+      {
+        title: "Agree the Scope",
+        text: "Per task, per project or ongoing: we agree what is covered and the price before work starts.",
+      },
+      {
+        title: "Build Safely",
+        text: "Changes are made and checked on a development or unpublished theme, so the live store keeps selling.",
+      },
+      {
+        title: "Test & Hand Back",
+        text: "Checked on mobile and desktop, with test orders where checkout is involved, then published when you approve.",
+      },
+    ],
+  },
+  faq: {
+    heading: "eCommerce Virtual Assistant FAQs",
+    items: [
+      {
+        q: "What does an eCommerce virtual assistant do?",
+        a: "An eCommerce virtual assistant takes ongoing online store tasks off a brand's team. Some handle admin like inboxes and orders; I'm a technical eCommerce VA, so I handle the store's build and update work: products and collections, page and theme changes, landing pages, funnels, tracking and QA.",
+      },
+      {
+        q: "Are you a Shopify virtual assistant?",
+        a: "Yes. Shopify is my main platform. I manage and update Shopify stores, edit themes in Liquid, and build product pages, collection pages and landing pages, as a Shopify developer working on your tasks like a virtual assistant.",
+      },
+      {
+        q: "Can you manage my Shopify store on an ongoing basis?",
+        a: "Yes. Brands send tasks as they come up, from product updates and sale setups to new landing pages and funnel changes. We agree the scope and price before work starts.",
+      },
+      {
+        q: "Can you upload and update products?",
+        a: "Yes. I add products, variants, images and descriptions, organise them into collections, and make sure the product pages display them properly.",
+      },
+      {
+        q: "Do you handle customer service or order processing?",
+        a: "No. I focus on the technical side of the store. For customer emails, order processing or bookkeeping, a general eCommerce VA is a better fit, and I can work alongside one.",
+      },
+      {
+        q: "Can you work with Checkout Champ or Funnelish funnels?",
+        a: "Yes. I build and update Checkout Champ and Funnelish funnels: landing pages, order forms, upsells, downsells and step paths, tested end to end with live test orders.",
+      },
+      {
+        q: "Do you work with agencies?",
+        a: "Yes. I work white label for agencies, handling store tasks for their clients under the agency's brand.",
+      },
+      {
+        q: "Where are you based, and what hours do you work?",
+        a: "I'm based in Rajkot, India and work with brands and agencies worldwide. Working hours and response times are agreed per project.",
+      },
+      {
+        q: "How is the work priced?",
+        a: "Per task, per project or as ongoing support, depending on what you need. Send the details through the inquiry form and I'll quote the agreed scope before any work starts.",
+      },
+    ],
+  },
+  related: {
+    heading: "Related Services",
+    links: [
+      {
+        label: "Shopify Development",
+        href: "/shopify-developer/",
+        text: "Product pages, collection pages, landing pages and Figma to Shopify builds.",
+      },
+      {
+        label: "Checkout Champ Developer",
+        href: "/checkout-champ-developer/",
+        text: "Checkout Champ funnels built and configured end to end, from landing page to post-purchase.",
+      },
+      {
+        label: "White Label Shopify Development",
+        href: "/white-label-shopify-development/",
+        text: "For agencies: Shopify store work delivered under your brand.",
+      },
+      {
+        label: "Landing Page Development",
+        href: "/landing-page-developer/",
+        text: "Advertorials, listicles and landing pages for paid traffic.",
+      },
+      {
+        label: "Shopify Development vs Theme Customization",
+        href: "/blog/shopify-development-vs-theme-customization/",
+        text: "When a store change needs a developer, and when the theme editor is enough.",
+      },
+    ],
+  },
+  cta: {
+    heading: "Need a Technical Hand on Your Store?",
+    description:
+      "Send me your store and the tasks piling up, and I'll reply with questions or a quote.",
+  },
+  knowsAbout: [
+    "eCommerce virtual assistant",
+    "Shopify virtual assistant",
+    "Shopify store management",
+    "Shopify product listing",
+    "Shopify",
+    "Shopify Liquid",
+    "Landing pages",
+    "Checkout Champ",
+    "Funnelish",
+    "Conversion tracking",
+    "A/B testing",
+  ],
+};

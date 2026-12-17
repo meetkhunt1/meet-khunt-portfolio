@@ -21,6 +21,7 @@ export const INDEXED_ROUTES: string[] = [
   "/shopify-developer/",
   "/shopify-store-redesign/",
   "/white-label-shopify-development/",
+  "/ecommerce-virtual-assistant/",
   "/landing-page-developer/",
   "/conversion-optimization/",
   AS_PATH,

@@ -5,7 +5,7 @@ import ServiceGraphic from "@/components/sections/ServiceGraphic";
 import { CONTACT } from "@/lib/data";
 
 /** A tool logo, or a drawn graphic for services with no tool of their own. */
-export type ToolMark = "shopify" | "checkout-champ" | "landing" | "cro";
+export type ToolMark = "shopify" | "checkout-champ" | "landing" | "cro" | "assistant";
 
 export type ServiceHeroContent = {
   /** Two-line headline: the first line in ink, the second in grey. */
@@ -77,7 +77,7 @@ const MARKS: Record<"shopify" | "checkout-champ", { src: string; label: string; 
  * scaled), a light grey border, a soft layered shadow and a slight tilt.
  */
 function ToolTile({ mark }: { mark: ToolMark }) {
-  if (mark === "landing" || mark === "cro") {
+  if (mark === "landing" || mark === "cro" || mark === "assistant") {
     return (
       <div className="relative size-[140px] -rotate-[8deg] overflow-hidden rounded-[17.8%] border border-white/15 bg-[#16161b] bg-[radial-gradient(ellipse_at_center,rgba(238,33,36,0.25),transparent_70%)] shadow-[0_10px_30px_-8px_rgba(0,0,0,0.8)] lg:size-[190px]">
         <ServiceGraphic kind={mark} />

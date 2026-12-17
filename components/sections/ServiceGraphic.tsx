@@ -6,7 +6,7 @@
  * faint red fills, and off-white for the "content" inside each drawing.
  */
 
-export type ServiceGraphicKind = "shopify" | "funnel" | "landing" | "cro";
+export type ServiceGraphicKind = "shopify" | "funnel" | "landing" | "cro" | "assistant";
 
 const RED = "#ff3b3e";
 const FILL = "rgba(238,33,36,0.10)";
@@ -32,6 +32,7 @@ export default function ServiceGraphic({ kind }: { kind: ServiceGraphicKind }) {
       {kind === "funnel" && <Funnel />}
       {kind === "landing" && <Landing />}
       {kind === "cro" && <Cro />}
+      {kind === "assistant" && <Assistant />}
     </svg>
   );
 }
@@ -183,6 +184,54 @@ function Cro() {
       <text x="89.5" y="49" textAnchor="middle" fontSize="9" fontFamily="var(--font-body), sans-serif" fill="#fff">
         B
       </text>
+    </>
+  );
+}
+
+/** A store task list being worked through: three tasks ticked, one in progress. */
+function Assistant() {
+  const rows = [
+    { y: 66, w: 70, done: true },
+    { y: 92, w: 58, done: true },
+    { y: 118, w: 76, done: true },
+    { y: 144, w: 50, done: false },
+  ];
+  return (
+    <>
+      <rect x="92" y="20" width="136" height="164" rx="12" {...line} fill={FILL} />
+      <rect x="106" y="34" width="62" height="7" rx="3.5" fill={INK} />
+      <rect x="106" y="46" width="38" height="4" rx="2" fill={DIM} />
+      {/* Shopping bag badge */}
+      <path d="M196 32h18l-2 18h-14z" {...line} />
+      <path d="M200 32c0-6 10-6 10 0" {...line} />
+      {rows.map((r) => (
+        <g key={r.y}>
+          <rect
+            x="106"
+            y={r.y}
+            width="14"
+            height="14"
+            rx="4"
+            fill={r.done ? RED : "none"}
+            stroke={RED}
+            strokeWidth="1.4"
+          />
+          {r.done && (
+            <path
+              d={`M109.5 ${r.y + 7.2}l3 3 5.5-6`}
+              fill="none"
+              stroke="#fff"
+              strokeWidth="1.6"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          )}
+          <rect x="128" y={r.y + 2} width={r.w} height="4" rx="2" fill={r.done ? DIM : INK} />
+          <rect x="128" y={r.y + 9} width={r.w - 24} height="3" rx="1.5" fill={DIM} opacity="0.6" />
+        </g>
+      ))}
+      {/* Cursor on the open task */}
+      <path d="M196 150l10 25 3.5-10 10-3.5z" fill="#fff" stroke={RED} strokeWidth="1.2" strokeLinejoin="round" />
     </>
   );
 }
