@@ -348,6 +348,7 @@ export const CC_GUIDES = {
     "konnektive-crm-vs-checkout-champ",
     "funnelish-vs-checkout-champ",
     "checkout-champ-shopify",
+    "checkout-champ-alternatives",
   ] as string[],
 };
 
