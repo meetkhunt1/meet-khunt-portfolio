@@ -349,6 +349,7 @@ export const CC_GUIDES = {
     "funnelish-vs-checkout-champ",
     "checkout-champ-shopify",
     "checkout-champ-alternatives",
+    "checkout-champ-upsells-downsells",
   ] as string[],
 };
 
