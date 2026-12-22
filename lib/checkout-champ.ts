@@ -350,6 +350,7 @@ export const CC_GUIDES = {
     "checkout-champ-shopify",
     "checkout-champ-alternatives",
     "checkout-champ-upsells-downsells",
+    "hire-checkout-champ-developer",
   ] as string[],
 };
 
