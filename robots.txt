@@ -1,0 +1,6 @@
+User-Agent: *
+Allow: /
+Disallow: /audit/
+Disallow: /t/
+
+Sitemap: https://meetkhunt.com/sitemap.xml
